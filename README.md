@@ -66,7 +66,8 @@ La creación y la consulta correcta devuelven este cuerpo:
   los estados HTTP 404, 201, 200 y 400.
 - **Día 2.** Añadí «Órbitas» como libro de ejemplo al arrancar. Comprobé
     que ocupa el ID 1 y que puedo crear y consultar otro libro con el ID 2.
-
+- **Día 3.** Limité el título a 80 caracteres. Comprobé que con 81
+  caracteres el servidor devuelve 400 y que con 80 devuelve 201.
 ## Vídeo explicativo
 
 [Ver la defensa de la Kata 4](https://youtu.be/vmN-1_MTgcQ)

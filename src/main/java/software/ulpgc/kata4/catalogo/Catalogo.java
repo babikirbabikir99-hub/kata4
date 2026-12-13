@@ -13,8 +13,12 @@ public final class Catalogo {
             throw new IllegalArgumentException("El título es obligatorio");
         }
 
-        Libro libro = new Libro(siguienteId++, titulo.strip());
-        libros.put(libro.id(), libro);
+        String tituloLimpio = titulo.strip();
+        if (tituloLimpio.length() > 80) {
+            throw new IllegalArgumentException("El título puede tener hasta 80 caracteres");
+        }
+
+        Libro libro = new Libro(siguienteId++, tituloLimpio);        libros.put(libro.id(), libro);
         return libro;
     }
 
