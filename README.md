@@ -64,6 +64,8 @@ La creación y la consulta correcta devuelven este cuerpo:
 
 - **Día 1.** Implementé la creación y la consulta de libros y comprobé
   los estados HTTP 404, 201, 200 y 400.
+- **Día 2.** Añadí «Órbitas» como libro de ejemplo al arrancar. Comprobé
+    que ocupa el ID 1 y que puedo crear y consultar otro libro con el ID 2.
 
 ## Vídeo explicativo
 

@@ -9,6 +9,7 @@ import software.ulpgc.kata4.web.LibrosHttp;
 public final class Main {
     public static void main(String[] args) {
         var catalogo = new Catalogo();
+        catalogo.crear("Órbitas");
         var gson = new GsonBuilder().setStrictness(Strictness.STRICT).create();
         var http = new LibrosHttp(catalogo, gson);
 
