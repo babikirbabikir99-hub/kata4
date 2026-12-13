@@ -67,4 +67,4 @@ La creación y la consulta correcta devuelven este cuerpo:
 
 ## Vídeo explicativo
 
-[Ver la defensa de la Kata 4](https://youtu.be/MoU2rJ29CzY?si=8T21GZUsaxuRz_eS)
+[Ver la defensa de la Kata 4](https://youtu.be/vmN-1_MTgcQ)
